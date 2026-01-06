@@ -1,16 +1,21 @@
-## Hi there 👋
+Hi there 👋
 
-<!--
-**jeffersonkibet/jeffersonkibet** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Geofrey, a Statistician and Economist base in Kenya. 
 
-Here are some ideas to get you started:
+I help organizations — especially NGOs and development programs — turn complex data into clear insights for decision-making and impact reporting.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My work spans the full data lifecycle: from cleaning and structuring datasets to advanced analysis, visualization, and building automated reporting systems. I am comfortable working with both program and operational data to support evidence-based planning.
+
+🔹 Core strengths:
+• Quantitative analysis & econometrics (regression, impact evaluation)
+• MEL frameworks, indicators & reporting
+• Business analytics & dashboards
+• Data cleaning & automation
+
+🛠 Tools: Excel, SQL, STATA, Python, R, Power BI
+
+I’ve built dashboards and data systems that streamline reporting, improve data quality, and help teams focus on learning rather than manual spreadsheets. I also have PMEAL training from Strathmore University, grounding my work in practical development-sector standards.
+
+I’m open to consulting, contract, and collaborative opportunities in data analytics, econometrics, and MEL.
+
+📩 Let’s connect or reach me at: jeffersonkibet@gmail.com or WhatsApp:+254728443468
